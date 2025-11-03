@@ -1,0 +1,7 @@
+first_name,last_name,postal_code,test_type
+John,Doe,12345,valid
+Jane,Smith,67890,valid
+Michael,Johnson,54321,valid
+,Doe,12345,missing_first_name
+John,,12345,missing_last_name
+John,Doe,,missing_postal_code

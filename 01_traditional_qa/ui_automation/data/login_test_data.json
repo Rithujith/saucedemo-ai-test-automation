@@ -1,0 +1,46 @@
+{
+  "valid_users": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expected_result": "success"
+    },
+    {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expected_result": "success"
+    },
+    {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "expected_result": "success"
+    }
+  ],
+  "invalid_users": [
+    {
+      "username": "invalid_user",
+      "password": "secret_sauce",
+      "expected_error": "Username and password do not match"
+    },
+    {
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expected_error": "Username and password do not match"
+    },
+    {
+      "username": "",
+      "password": "secret_sauce",
+      "expected_error": "Username is required"
+    },
+    {
+      "username": "standard_user",
+      "password": "",
+      "expected_error": "Password is required"
+    },
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_error": "Sorry, this user has been locked out"
+    }
+  ]
+}

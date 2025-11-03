@@ -1,0 +1,49 @@
+{
+  "new_user": {
+    "name": "John Doe",
+    "username": "johndoe",
+    "email": "johndoe@example.com",
+    "address": {
+      "street": "123 Main St",
+      "suite": "Apt. 4",
+      "city": "New York",
+      "zipcode": "10001",
+      "geo": {
+        "lat": "40.7128",
+        "lng": "-74.0060"
+      }
+    },
+    "phone": "1-555-123-4567",
+    "website": "johndoe.com",
+    "company": {
+      "name": "Acme Corp",
+      "catchPhrase": "Innovation at its best",
+      "bs": "transform cutting-edge solutions"
+    }
+  },
+  "new_post": {
+    "userId": 1,
+    "title": "Test Post Title",
+    "body": "This is a test post body with sample content for API testing."
+  },
+  "new_comment": {
+    "postId": 1,
+    "name": "Test Comment",
+    "email": "testuser@example.com",
+    "body": "This is a test comment for API testing purposes."
+  },
+  "update_user": {
+    "name": "John Doe Updated",
+    "email": "johndoe.updated@example.com"
+  },
+  "invalid_data": {
+    "user": {
+      "name": "",
+      "email": "invalid-email"
+    },
+    "post": {
+      "userId": "invalid",
+      "title": ""
+    }
+  }
+}
